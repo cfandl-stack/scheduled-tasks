@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T03:00:40Z",
-  "report_date": "2026-11-28",
+  "generated_at": "2026-12-05T02:44:07Z",
+  "report_date": "2026-12-05",
   "signal_count": 0,
   "buy_signals": [],
   "full_status": [
@@ -30,7 +30,7 @@
     },
     {
       "commodity": "10-Year Treasury",
-      "commercial_signal": true,
+      "commercial_signal": false,
       "trend_signal": false,
       "combined": false
     },
