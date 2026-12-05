@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T01:15:05Z",
-  "as_of": "2026-12-03",
-  "index": 35,
-  "today": 37,
+  "generated_at": "2026-12-05T08:03:33Z",
+  "as_of": "2026-12-04",
+  "index": 33,
+  "today": 24,
   "rating": "Fear",
   "rating_de": "Angst",
-  "previous_day": 35,
-  "one_week_ago": 23,
-  "one_month_ago": 46,
+  "previous_day": 34,
+  "one_week_ago": 25,
+  "one_month_ago": 47,
   "components_scored": 9,
   "groups": [
     {
@@ -17,37 +17,37 @@
         {
           "key": "funding",
           "name_de": "Funding",
-          "score": 10,
-          "value": 0.001267,
-          "value_label": "+0,0013 %",
-          "value_date": "2026-12-03",
+          "score": 61,
+          "value": 0.005805,
+          "value_label": "+0,0058 %",
+          "value_date": "2026-12-04",
           "description_de": "Wer zahlt, um long zu sein: Tagesmittel der Perpetual-Funding-Rate (je 8 Stunden). Hohes Funding = gehebelte Longs = Gier.",
           "source": "OKX",
-          "history_days": 144,
+          "history_days": 145,
           "error": null
         },
         {
           "key": "oi_change",
           "name_de": "Open-Interest-Änderung",
-          "score": 94,
-          "value": 4.741143,
-          "value_label": "+4,7 %",
-          "value_date": "2026-12-03",
+          "score": 2,
+          "value": -6.748421,
+          "value_label": "−6,7 %",
+          "value_date": "2026-12-04",
           "description_de": "24-Stunden-Änderung des offenen BTC-Futures-Interesses: frischer Hebel fließt rein (Gier) oder wird abgebaut (Angst).",
           "source": "OKX",
-          "history_days": 224,
+          "history_days": 225,
           "error": null
         },
         {
           "key": "long_short",
           "name_de": "Long/Short",
-          "score": 100,
-          "value": 3.82,
-          "value_label": "3,82",
-          "value_date": "2026-12-03",
+          "score": 88,
+          "value": 2.52,
+          "value_label": "2,52",
+          "value_date": "2026-12-04",
           "description_de": "Verhältnis der Konten mit Long- zu Short-Positionen. Mehr Longs = Gier.",
           "source": "OKX",
-          "history_days": 225,
+          "history_days": 226,
           "error": null
         },
         {
@@ -65,13 +65,13 @@
         {
           "key": "rsi_vol",
           "name_de": "RSI und Volatilität",
-          "score": 17,
-          "value": 27.099753,
-          "value_label": "RSI 27",
-          "value_date": "2026-12-02",
+          "score": 4,
+          "value": 12.71964,
+          "value_label": "RSI 13",
+          "value_date": "2026-12-04",
           "description_de": "Wie überdehnt der Kurs ist: Mittel aus RSI(14) und invertierter 30-Tage-Volatilität. Hoher RSI bei ruhigem Markt = Gier.",
           "source": "Yahoo Finance",
-          "history_days": 364,
+          "history_days": 365,
           "error": null
         }
       ]
@@ -83,10 +83,10 @@
         {
           "key": "etf_flows",
           "name_de": "ETF-Flows",
-          "score": 42,
-          "value": -91600000.0,
-          "value_label": "−92 Mio. $",
-          "value_date": "2026-12-03",
+          "score": 5,
+          "value": -535700000.0,
+          "value_label": "−536 Mio. $",
+          "value_date": "2026-12-04",
           "description_de": "Netto-Zu- und -Abflüsse der US-Spot-Bitcoin-ETFs am Tag.",
           "source": "Farside",
           "history_days": 251,
@@ -95,10 +95,10 @@
         {
           "key": "stablecoins",
           "name_de": "Stablecoin-Zufluss",
-          "score": 32,
-          "value": -0.373362,
-          "value_label": "−0,4 %",
-          "value_date": "2026-12-03",
+          "score": 24,
+          "value": -0.549492,
+          "value_label": "−0,5 %",
+          "value_date": "2026-12-04",
           "description_de": "7-Tage-Änderung der gesamten Stablecoin-Marktkapitalisierung: trockenes Pulver, das in den Markt kommt.",
           "source": "DefiLlama",
           "history_days": 365,
@@ -107,10 +107,10 @@
         {
           "key": "coinbase_premium",
           "name_de": "Coinbase-Premium",
-          "score": 2,
-          "value": -0.190017,
-          "value_label": "−0,190 %",
-          "value_date": "2026-12-03",
+          "score": 18,
+          "value": -0.126088,
+          "value_label": "−0,126 %",
+          "value_date": "2026-12-04",
           "description_de": "Aufschlag von BTC-USD auf Coinbase gegenüber BTC-USDT im Ausland: US-Käufer zahlen mehr = Gier.",
           "source": "Coinbase vs. Binance",
           "history_days": 365,
@@ -119,10 +119,10 @@
         {
           "key": "vix",
           "name_de": "VIX",
-          "score": 35,
-          "value": 18.459999,
-          "value_label": "18,5",
-          "value_date": "2026-12-03",
+          "score": 15,
+          "value": 21.67,
+          "value_label": "21,7",
+          "value_date": "2026-12-04",
           "description_de": "Die Angst der Wall Street. Hoher VIX = Angst (invertiert).",
           "source": "Yahoo Finance",
           "history_days": 254,
@@ -131,10 +131,10 @@
         {
           "key": "dxy",
           "name_de": "DXY-Trend",
-          "score": 0,
-          "value": 105.151001,
-          "value_label": "105,2",
-          "value_date": "2026-12-03",
+          "score": 1,
+          "value": 104.900002,
+          "value_label": "104,9",
+          "value_date": "2026-12-04",
           "description_de": "20-Tage-Trend des Dollar-Index: ein starker Dollar entzieht Liquidität (invertiert). Angezeigt ist der Indexstand.",
           "source": "Yahoo Finance (DX-Y.NYB)",
           "history_days": 251,
@@ -144,11 +144,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2025-12-04",
-      "daily": 60,
-      "index": 54
-    },
     {
       "date": "2025-12-05",
       "daily": 58,
@@ -1966,8 +1961,13 @@
     },
     {
       "date": "2026-12-03",
-      "daily": 37,
-      "index": 35
+      "daily": 31,
+      "index": 34
+    },
+    {
+      "date": "2026-12-04",
+      "daily": 24,
+      "index": 33
     }
   ]
 }
