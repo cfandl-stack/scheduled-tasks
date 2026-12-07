@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T07:50:54Z",
-  "as_of": "2026-12-05",
-  "index": 31,
-  "today": 17,
+  "generated_at": "2026-12-07T08:36:21Z",
+  "as_of": "2026-12-06",
+  "index": 30,
+  "today": 28,
   "rating": "Fear",
   "rating_de": "Angst",
-  "previous_day": 33,
-  "one_week_ago": 28,
-  "one_month_ago": 45,
+  "previous_day": 31,
+  "one_week_ago": 30,
+  "one_month_ago": 44,
   "components_scored": 9,
   "groups": [
     {
@@ -17,37 +17,37 @@
         {
           "key": "funding",
           "name_de": "Funding",
-          "score": 6,
-          "value": -0.000277,
-          "value_label": "−0,0003 %",
-          "value_date": "2026-12-05",
+          "score": 3,
+          "value": -0.000893,
+          "value_label": "−0,0009 %",
+          "value_date": "2026-12-06",
           "description_de": "Wer zahlt, um long zu sein: Tagesmittel der Perpetual-Funding-Rate (je 8 Stunden). Hohes Funding = gehebelte Longs = Gier.",
           "source": "OKX",
-          "history_days": 146,
+          "history_days": 147,
           "error": null
         },
         {
           "key": "oi_change",
           "name_de": "Open-Interest-Änderung",
-          "score": 0,
-          "value": -21.933338,
-          "value_label": "−21,9 %",
-          "value_date": "2026-12-05",
+          "score": 84,
+          "value": 2.448148,
+          "value_label": "+2,4 %",
+          "value_date": "2026-12-06",
           "description_de": "24-Stunden-Änderung des offenen BTC-Futures-Interesses: frischer Hebel fließt rein (Gier) oder wird abgebaut (Angst).",
           "source": "OKX",
-          "history_days": 226,
+          "history_days": 227,
           "error": null
         },
         {
           "key": "long_short",
           "name_de": "Long/Short",
-          "score": 85,
-          "value": 2.32,
-          "value_label": "2,32",
-          "value_date": "2026-12-05",
+          "score": 81,
+          "value": 2.13,
+          "value_label": "2,13",
+          "value_date": "2026-12-06",
           "description_de": "Verhältnis der Konten mit Long- zu Short-Positionen. Mehr Longs = Gier.",
           "source": "OKX",
-          "history_days": 227,
+          "history_days": 228,
           "error": null
         },
         {
@@ -65,10 +65,10 @@
         {
           "key": "rsi_vol",
           "name_de": "RSI und Volatilität",
-          "score": 4,
-          "value": 11.539374,
-          "value_label": "RSI 12",
-          "value_date": "2026-12-05",
+          "score": 6,
+          "value": 22.728139,
+          "value_label": "RSI 23",
+          "value_date": "2026-12-06",
           "description_de": "Wie überdehnt der Kurs ist: Mittel aus RSI(14) und invertierter 30-Tage-Volatilität. Hoher RSI bei ruhigem Markt = Gier.",
           "source": "Yahoo Finance",
           "history_days": 365,
@@ -95,10 +95,10 @@
         {
           "key": "stablecoins",
           "name_de": "Stablecoin-Zufluss",
-          "score": 16,
-          "value": -0.854964,
+          "score": 14,
+          "value": -0.930458,
           "value_label": "−0,9 %",
-          "value_date": "2026-12-05",
+          "value_date": "2026-12-06",
           "description_de": "7-Tage-Änderung der gesamten Stablecoin-Marktkapitalisierung: trockenes Pulver, das in den Markt kommt.",
           "source": "DefiLlama",
           "history_days": 365,
@@ -107,10 +107,10 @@
         {
           "key": "coinbase_premium",
           "name_de": "Coinbase-Premium",
-          "score": 18,
-          "value": -0.12823,
-          "value_label": "−0,128 %",
-          "value_date": "2026-12-05",
+          "score": 42,
+          "value": -0.082341,
+          "value_label": "−0,082 %",
+          "value_date": "2026-12-06",
           "description_de": "Aufschlag von BTC-USD auf Coinbase gegenüber BTC-USDT im Ausland: US-Käufer zahlen mehr = Gier.",
           "source": "Coinbase vs. Binance",
           "history_days": 365,
@@ -144,11 +144,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2025-12-06",
-      "daily": 60,
-      "index": 56
-    },
     {
       "date": "2025-12-07",
       "daily": 56,
@@ -1968,6 +1963,11 @@
       "date": "2026-12-05",
       "daily": 17,
       "index": 31
+    },
+    {
+      "date": "2026-12-06",
+      "daily": 28,
+      "index": 30
     }
   ]
 }
