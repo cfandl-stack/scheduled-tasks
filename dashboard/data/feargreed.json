@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-05T03:38:55Z",
-  "as_of": "2026-12-04",
-  "score": 28,
-  "rating": "Fear",
-  "rating_de": "Angst",
-  "previous_close": 24,
+  "generated_at": "2026-12-08T07:41:50Z",
+  "as_of": "2026-12-07",
+  "score": 21,
+  "rating": "Extreme Fear",
+  "rating_de": "Extreme Angst",
+  "previous_close": 28,
   "one_week_ago": 13,
-  "one_month_ago": 28,
-  "one_year_ago": 67,
+  "one_month_ago": 4,
+  "one_year_ago": 75,
   "components": [
     {
       "key": "momentum",
       "name": "Market Momentum",
       "name_de": "Marktmomentum",
-      "score": 5,
+      "score": 3,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -3.6001,
-      "value_label": "S&P 500 vs. 125T-Schnitt: -3.6%",
+      "value": -4.5682,
+      "value_label": "S&P 500 vs. 125T-Schnitt: -4.6%",
       "description_de": "S&P 500 im Vergleich zu seinem gleitenden 125-Tage-Durchschnitt. Deutlich darüber = Gier."
     },
     {
       "key": "strength",
       "name": "Stock Price Strength",
       "name_de": "Kursstärke",
-      "score": 65,
-      "rating": "Greed",
-      "rating_de": "Gier",
-      "value": 5.7143,
-      "value_label": "Netto 52W-Hochs: +5.7% des Korbs",
+      "score": 50,
+      "rating": "Neutral",
+      "rating_de": "Neutral",
+      "value": 3.8095,
+      "value_label": "Netto 52W-Hochs: +3.8% des Korbs",
       "description_de": "Anteil der ~100 größten US-Aktien auf 52-Wochen-Hoch minus Anteil auf 52-Wochen-Tief (Näherung für NYSE-Hochs/-Tiefs)."
     },
     {
       "key": "breadth",
       "name": "Stock Price Breadth",
       "name_de": "Marktbreite",
-      "score": 4,
+      "score": 3,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -16.4003,
-      "value_label": "Netto-Aufwärtsvolumen (20T): -16.4%",
+      "value": -17.9143,
+      "value_label": "Netto-Aufwärtsvolumen (20T): -17.9%",
       "description_de": "Volumen steigender minus fallender Aktien des Korbs über 20 Tage (Näherung für den McClellan Volume Summation Index)."
     },
     {
@@ -49,7 +49,7 @@
       "score": 19,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": 0.935,
+      "value": 0.9364,
       "value_label": "VIX/VIX3M (5T-Ø): 0.94",
       "description_de": "5-Tage-Schnitt von VIX/VIX3M als Ersatz für die Put/Call-Ratio. Hoher Wert = teure kurzfristige Absicherung = Angst."
     },
@@ -57,41 +57,37 @@
       "key": "volatility",
       "name": "Market Volatility",
       "name_de": "Marktvolatilität",
-      "score": 30,
-      "rating": "Fear",
-      "rating_de": "Angst",
-      "value": 8.7513,
-      "value_label": "VIX vs. 50T-Schnitt: +8.8%",
+      "score": 22,
+      "rating": "Extreme Fear",
+      "rating_de": "Extreme Angst",
+      "value": 15.8944,
+      "value_label": "VIX vs. 50T-Schnitt: +15.9%",
       "description_de": "VIX im Vergleich zu seinem gleitenden 50-Tage-Durchschnitt. Steigende Volatilität = Angst."
     },
     {
       "key": "safe_haven",
       "name": "Safe Haven Demand",
       "name_de": "Nachfrage nach sicheren Häfen",
-      "score": 45,
-      "rating": "Neutral",
-      "rating_de": "Neutral",
-      "value": 0.514,
-      "value_label": "SPY − IEF (20T): +0.5 Pp",
+      "score": 30,
+      "rating": "Fear",
+      "rating_de": "Angst",
+      "value": -0.9555,
+      "value_label": "SPY − IEF (20T): -1.0 Pp",
       "description_de": "20-Tage-Rendite von Aktien (SPY) minus Staatsanleihen (IEF). Anleihen vorne = Flucht in Sicherheit = Angst."
     },
     {
       "key": "junk_bond",
       "name": "Junk Bond Demand",
       "name_de": "Nachfrage nach Hochzinsanleihen",
-      "score": 28,
-      "rating": "Fear",
-      "rating_de": "Angst",
-      "value": -0.0182,
-      "value_label": "HYG − IEF (20T): -0.0 Pp",
+      "score": 22,
+      "rating": "Extreme Fear",
+      "rating_de": "Extreme Angst",
+      "value": -0.4166,
+      "value_label": "HYG − IEF (20T): -0.4 Pp",
       "description_de": "20-Tage-Rendite von Hochzinsanleihen (HYG) minus Staatsanleihen (IEF) als Näherung für den Renditeaufschlag. Junk Bonds vorne = Gier."
     }
   ],
   "history": [
-    {
-      "date": "2025-12-09",
-      "score": 62
-    },
     {
       "date": "2025-12-10",
       "score": 71
@@ -1095,6 +1091,10 @@
     {
       "date": "2026-12-04",
       "score": 28
+    },
+    {
+      "date": "2026-12-07",
+      "score": 21
     }
   ]
 }
