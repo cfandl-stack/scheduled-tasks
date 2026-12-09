@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-08T07:41:50Z",
-  "as_of": "2026-12-07",
-  "score": 21,
+  "generated_at": "2026-12-09T06:44:45Z",
+  "as_of": "2026-12-08",
+  "score": 20,
   "rating": "Extreme Fear",
   "rating_de": "Extreme Angst",
-  "previous_close": 28,
-  "one_week_ago": 13,
+  "previous_close": 21,
+  "one_week_ago": 26,
   "one_month_ago": 4,
-  "one_year_ago": 75,
+  "one_year_ago": 65,
   "components": [
     {
       "key": "momentum",
       "name": "Market Momentum",
       "name_de": "Marktmomentum",
-      "score": 3,
+      "score": 4,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -4.5682,
-      "value_label": "S&P 500 vs. 125T-Schnitt: -4.6%",
+      "value": -4.1108,
+      "value_label": "S&P 500 vs. 125T-Schnitt: -4.1%",
       "description_de": "S&P 500 im Vergleich zu seinem gleitenden 125-Tage-Durchschnitt. Deutlich darüber = Gier."
     },
     {
@@ -35,21 +35,21 @@
       "key": "breadth",
       "name": "Stock Price Breadth",
       "name_de": "Marktbreite",
-      "score": 3,
+      "score": 2,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -17.9143,
-      "value_label": "Netto-Aufwärtsvolumen (20T): -17.9%",
+      "value": -20.5492,
+      "value_label": "Netto-Aufwärtsvolumen (20T): -20.5%",
       "description_de": "Volumen steigender minus fallender Aktien des Korbs über 20 Tage (Näherung für den McClellan Volume Summation Index)."
     },
     {
       "key": "put_call",
       "name": "Put and Call Options",
       "name_de": "Put/Call-Optionen",
-      "score": 19,
+      "score": 18,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": 0.9364,
+      "value": 0.9424,
       "value_label": "VIX/VIX3M (5T-Ø): 0.94",
       "description_de": "5-Tage-Schnitt von VIX/VIX3M als Ersatz für die Put/Call-Ratio. Hoher Wert = teure kurzfristige Absicherung = Angst."
     },
@@ -57,41 +57,37 @@
       "key": "volatility",
       "name": "Market Volatility",
       "name_de": "Marktvolatilität",
-      "score": 22,
-      "rating": "Extreme Fear",
-      "rating_de": "Extreme Angst",
-      "value": 15.8944,
-      "value_label": "VIX vs. 50T-Schnitt: +15.9%",
+      "score": 32,
+      "rating": "Fear",
+      "rating_de": "Angst",
+      "value": 8.1453,
+      "value_label": "VIX vs. 50T-Schnitt: +8.1%",
       "description_de": "VIX im Vergleich zu seinem gleitenden 50-Tage-Durchschnitt. Steigende Volatilität = Angst."
     },
     {
       "key": "safe_haven",
       "name": "Safe Haven Demand",
       "name_de": "Nachfrage nach sicheren Häfen",
-      "score": 30,
-      "rating": "Fear",
-      "rating_de": "Angst",
-      "value": -0.9555,
-      "value_label": "SPY − IEF (20T): -1.0 Pp",
+      "score": 14,
+      "rating": "Extreme Fear",
+      "rating_de": "Extreme Angst",
+      "value": -2.7508,
+      "value_label": "SPY − IEF (20T): -2.8 Pp",
       "description_de": "20-Tage-Rendite von Aktien (SPY) minus Staatsanleihen (IEF). Anleihen vorne = Flucht in Sicherheit = Angst."
     },
     {
       "key": "junk_bond",
       "name": "Junk Bond Demand",
       "name_de": "Nachfrage nach Hochzinsanleihen",
-      "score": 22,
+      "score": 19,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -0.4166,
-      "value_label": "HYG − IEF (20T): -0.4 Pp",
+      "value": -0.6641,
+      "value_label": "HYG − IEF (20T): -0.7 Pp",
       "description_de": "20-Tage-Rendite von Hochzinsanleihen (HYG) minus Staatsanleihen (IEF) als Näherung für den Renditeaufschlag. Junk Bonds vorne = Gier."
     }
   ],
   "history": [
-    {
-      "date": "2025-12-10",
-      "score": 71
-    },
     {
       "date": "2025-12-11",
       "score": 71
@@ -1095,6 +1091,10 @@
     {
       "date": "2026-12-07",
       "score": 21
+    },
+    {
+      "date": "2026-12-08",
+      "score": 20
     }
   ]
 }
