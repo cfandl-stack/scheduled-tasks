@@ -1,101 +1,93 @@
 {
-  "generated_at": "2026-12-12T11:51:37Z",
-  "as_of": "2026-12-11",
-  "score": 7,
+  "generated_at": "2026-12-15T16:02:01Z",
+  "as_of": "2026-12-15",
+  "score": 6,
   "rating": "Extreme Fear",
   "rating_de": "Extreme Angst",
-  "previous_close": 4,
-  "one_week_ago": 28,
-  "one_month_ago": 23,
-  "one_year_ago": 71,
+  "previous_close": 5,
+  "one_week_ago": 20,
+  "one_month_ago": 32,
+  "one_year_ago": 69,
   "components": [
     {
       "key": "momentum",
       "name": "Market Momentum",
       "name_de": "Marktmomentum",
-      "score": 1,
+      "score": 0,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -6.5336,
-      "value_label": "S&P 500 vs. 125T-Schnitt: -6.5%",
+      "value": -7.9917,
+      "value_label": "S&P 500 vs. 125T-Schnitt: -8.0%",
       "description_de": "S&P 500 im Vergleich zu seinem gleitenden 125-Tage-Durchschnitt. Deutlich darüber = Gier."
     },
     {
       "key": "strength",
       "name": "Stock Price Strength",
       "name_de": "Kursstärke",
-      "score": 3,
+      "score": 1,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -2.8571,
-      "value_label": "Netto 52W-Hochs: -2.9% des Korbs",
+      "value": -4.7619,
+      "value_label": "Netto 52W-Hochs: -4.8% des Korbs",
       "description_de": "Anteil der ~100 größten US-Aktien auf 52-Wochen-Hoch minus Anteil auf 52-Wochen-Tief (Näherung für NYSE-Hochs/-Tiefs)."
     },
     {
       "key": "breadth",
       "name": "Stock Price Breadth",
       "name_de": "Marktbreite",
-      "score": 1,
+      "score": 2,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -21.8252,
-      "value_label": "Netto-Aufwärtsvolumen (20T): -21.8%",
+      "value": -20.8574,
+      "value_label": "Netto-Aufwärtsvolumen (20T): -20.9%",
       "description_de": "Volumen steigender minus fallender Aktien des Korbs über 20 Tage (Näherung für den McClellan Volume Summation Index)."
     },
     {
       "key": "put_call",
       "name": "Put and Call Options",
       "name_de": "Put/Call-Optionen",
-      "score": 14,
+      "score": 13,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": 0.9696,
-      "value_label": "VIX/VIX3M (5T-Ø): 0.97",
+      "value": 0.9757,
+      "value_label": "VIX/VIX3M (5T-Ø): 0.98",
       "description_de": "5-Tage-Schnitt von VIX/VIX3M als Ersatz für die Put/Call-Ratio. Hoher Wert = teure kurzfristige Absicherung = Angst."
     },
     {
       "key": "volatility",
       "name": "Market Volatility",
       "name_de": "Marktvolatilität",
-      "score": 25,
-      "rating": "Fear",
-      "rating_de": "Angst",
-      "value": 12.7043,
-      "value_label": "VIX vs. 50T-Schnitt: +12.7%",
+      "score": 19,
+      "rating": "Extreme Fear",
+      "rating_de": "Extreme Angst",
+      "value": 19.451,
+      "value_label": "VIX vs. 50T-Schnitt: +19.5%",
       "description_de": "VIX im Vergleich zu seinem gleitenden 50-Tage-Durchschnitt. Steigende Volatilität = Angst."
     },
     {
       "key": "safe_haven",
       "name": "Safe Haven Demand",
       "name_de": "Nachfrage nach sicheren Häfen",
-      "score": 1,
+      "score": 2,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -8.8714,
-      "value_label": "SPY − IEF (20T): -8.9 Pp",
+      "value": -8.4441,
+      "value_label": "SPY − IEF (20T): -8.4 Pp",
       "description_de": "20-Tage-Rendite von Aktien (SPY) minus Staatsanleihen (IEF). Anleihen vorne = Flucht in Sicherheit = Angst."
     },
     {
       "key": "junk_bond",
       "name": "Junk Bond Demand",
       "name_de": "Nachfrage nach Hochzinsanleihen",
-      "score": 0,
+      "score": 2,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -2.6304,
+      "value": -2.608,
       "value_label": "HYG − IEF (20T): -2.6 Pp",
       "description_de": "20-Tage-Rendite von Hochzinsanleihen (HYG) minus Staatsanleihen (IEF) als Näherung für den Renditeaufschlag. Junk Bonds vorne = Gier."
     }
   ],
   "history": [
-    {
-      "date": "2025-12-16",
-      "score": 62
-    },
-    {
-      "date": "2025-12-17",
-      "score": 56
-    },
     {
       "date": "2025-12-18",
       "score": 62
@@ -1095,6 +1087,14 @@
     {
       "date": "2026-12-11",
       "score": 7
+    },
+    {
+      "date": "2026-12-14",
+      "score": 5
+    },
+    {
+      "date": "2026-12-15",
+      "score": 6
     }
   ]
 }
