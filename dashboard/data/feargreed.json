@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-22T03:19:46Z",
-  "as_of": "2026-12-21",
-  "score": 58,
+  "generated_at": "2026-12-23T02:19:04Z",
+  "as_of": "2026-12-22",
+  "score": 61,
   "rating": "Greed",
   "rating_de": "Gier",
-  "previous_close": 39,
-  "one_week_ago": 6,
+  "previous_close": 63,
+  "one_week_ago": 5,
   "one_month_ago": 1,
-  "one_year_ago": 76,
+  "one_year_ago": 83,
   "components": [
     {
       "key": "momentum",
       "name": "Market Momentum",
       "name_de": "Marktmomentum",
-      "score": 14,
+      "score": 12,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -2.5916,
-      "value_label": "S&P 500 vs. 125T-Schnitt: -2.6%",
+      "value": -2.9996,
+      "value_label": "S&P 500 vs. 125T-Schnitt: -3.0%",
       "description_de": "S&P 500 im Vergleich zu seinem gleitenden 125-Tage-Durchschnitt. Deutlich darüber = Gier."
     },
     {
@@ -35,41 +35,44 @@
       "key": "breadth",
       "name": "Stock Price Breadth",
       "name_de": "Marktbreite",
-      "score": 85,
-      "rating": "Extreme Greed",
-      "rating_de": "Extreme Gier",
-      "value": 9.1753,
-      "value_label": "Netto-Aufwärtsvolumen (20T): +9.2%",
+      "score": 67,
+      "rating": "Greed",
+      "rating_de": "Gier",
+      "value": 4.3921,
+      "value_label": "Netto-Aufwärtsvolumen (20T): +4.4%",
       "description_de": "Volumen steigender minus fallender Aktien des Korbs über 20 Tage (Näherung für den McClellan Volume Summation Index)."
     },
     {
       "key": "put_call",
       "name": "Put and Call Options",
       "name_de": "Put/Call-Optionen",
-      "score": 32,
+      "score": 42,
       "rating": "Fear",
       "rating_de": "Angst",
-      "value": 0.9182,
-      "value_label": "VIX/VIX3M (5T-Ø): 0.92",
+      "value": 0.8939,
+      "value_label": "VIX/VIX3M (5T-Ø): 0.89",
       "description_de": "5-Tage-Schnitt von VIX/VIX3M als Ersatz für die Put/Call-Ratio. Hoher Wert = teure kurzfristige Absicherung = Angst."
     },
     {
       "key": "volatility",
       "name": "Market Volatility",
       "name_de": "Marktvolatilität",
-      "score": 95,
+      "score": 91,
       "rating": "Extreme Greed",
       "rating_de": "Extreme Gier",
-      "value": -20.482,
-      "value_label": "VIX vs. 50T-Schnitt: -20.5%",
+      "value": -19.0024,
+      "value_label": "VIX vs. 50T-Schnitt: -19.0%",
       "description_de": "VIX im Vergleich zu seinem gleitenden 50-Tage-Durchschnitt. Steigende Volatilität = Angst."
     },
     {
       "key": "safe_haven",
       "name": "Safe Haven Demand",
       "name_de": "Nachfrage nach sicheren Häfen",
-      "score": null,
-      "error": "KeyError: 'No data for SPY'",
+      "score": 92,
+      "rating": "Extreme Greed",
+      "rating_de": "Extreme Gier",
+      "value": 6.7044,
+      "value_label": "SPY − IEF (20T): +6.7 Pp",
       "description_de": "20-Tage-Rendite von Aktien (SPY) minus Staatsanleihen (IEF). Anleihen vorne = Flucht in Sicherheit = Angst."
     },
     {
@@ -86,60 +89,56 @@
   ],
   "history": [
     {
-      "date": "2025-12-24",
-      "score": 85
-    },
-    {
       "date": "2025-12-26",
-      "score": 79
+      "score": 78
     },
     {
       "date": "2025-12-29",
-      "score": 70
+      "score": 68
     },
     {
       "date": "2025-12-30",
-      "score": 66
+      "score": 64
     },
     {
       "date": "2025-12-31",
-      "score": 60
+      "score": 58
     },
     {
       "date": "2026-01-02",
-      "score": 69
-    },
-    {
-      "date": "2026-01-05",
-      "score": 73
-    },
-    {
-      "date": "2026-01-06",
-      "score": 73
-    },
-    {
-      "date": "2026-01-07",
-      "score": 54
-    },
-    {
-      "date": "2026-01-08",
-      "score": 67
-    },
-    {
-      "date": "2026-01-09",
-      "score": 67
-    },
-    {
-      "date": "2026-01-12",
-      "score": 70
-    },
-    {
-      "date": "2026-01-13",
       "score": 66
     },
     {
+      "date": "2026-01-05",
+      "score": 69
+    },
+    {
+      "date": "2026-01-06",
+      "score": 70
+    },
+    {
+      "date": "2026-01-07",
+      "score": 53
+    },
+    {
+      "date": "2026-01-08",
+      "score": 65
+    },
+    {
+      "date": "2026-01-09",
+      "score": 65
+    },
+    {
+      "date": "2026-01-12",
+      "score": 68
+    },
+    {
+      "date": "2026-01-13",
+      "score": 65
+    },
+    {
       "date": "2026-01-14",
-      "score": 62
+      "score": 60
     },
     {
       "date": "2026-01-15",
@@ -147,11 +146,11 @@
     },
     {
       "date": "2026-01-16",
-      "score": 66
+      "score": 68
     },
     {
       "date": "2026-01-20",
-      "score": 37
+      "score": 39
     },
     {
       "date": "2026-01-21",
@@ -159,23 +158,23 @@
     },
     {
       "date": "2026-01-22",
-      "score": 60
+      "score": 58
     },
     {
       "date": "2026-01-23",
-      "score": 50
+      "score": 48
     },
     {
       "date": "2026-01-26",
-      "score": 49
+      "score": 48
     },
     {
       "date": "2026-01-27",
-      "score": 61
+      "score": 60
     },
     {
       "date": "2026-01-28",
-      "score": 59
+      "score": 60
     },
     {
       "date": "2026-01-29",
@@ -183,91 +182,91 @@
     },
     {
       "date": "2026-01-30",
-      "score": 54
-    },
-    {
-      "date": "2026-02-02",
-      "score": 63
-    },
-    {
-      "date": "2026-02-03",
       "score": 55
     },
     {
+      "date": "2026-02-02",
+      "score": 64
+    },
+    {
+      "date": "2026-02-03",
+      "score": 53
+    },
+    {
       "date": "2026-02-04",
-      "score": 51
+      "score": 48
     },
     {
       "date": "2026-02-05",
-      "score": 39
+      "score": 36
     },
     {
       "date": "2026-02-06",
-      "score": 46
+      "score": 44
     },
     {
       "date": "2026-02-09",
-      "score": 47
+      "score": 45
     },
     {
       "date": "2026-02-10",
-      "score": 39
+      "score": 37
     },
     {
       "date": "2026-02-11",
-      "score": 43
+      "score": 41
     },
     {
       "date": "2026-02-12",
-      "score": 31
+      "score": 29
     },
     {
       "date": "2026-02-13",
-      "score": 35
-    },
-    {
-      "date": "2026-02-17",
-      "score": 25
-    },
-    {
-      "date": "2026-02-18",
-      "score": 37
-    },
-    {
-      "date": "2026-02-19",
       "score": 32
     },
     {
+      "date": "2026-02-17",
+      "score": 24
+    },
+    {
+      "date": "2026-02-18",
+      "score": 36
+    },
+    {
+      "date": "2026-02-19",
+      "score": 31
+    },
+    {
       "date": "2026-02-20",
-      "score": 35
-    },
-    {
-      "date": "2026-02-23",
-      "score": 25
-    },
-    {
-      "date": "2026-02-24",
-      "score": 37
-    },
-    {
-      "date": "2026-02-25",
-      "score": 37
-    },
-    {
-      "date": "2026-02-26",
-      "score": 30
-    },
-    {
-      "date": "2026-02-27",
       "score": 34
     },
     {
+      "date": "2026-02-23",
+      "score": 24
+    },
+    {
+      "date": "2026-02-24",
+      "score": 34
+    },
+    {
+      "date": "2026-02-25",
+      "score": 34
+    },
+    {
+      "date": "2026-02-26",
+      "score": 28
+    },
+    {
+      "date": "2026-02-27",
+      "score": 32
+    },
+    {
       "date": "2026-03-02",
-      "score": 33
+      "score": 31
     },
     {
       "date": "2026-03-03",
-      "score": 18
+      "score": 17
     },
     {
       "date": "2026-03-04",
@@ -279,7 +278,7 @@
     },
     {
       "date": "2026-03-06",
-      "score": 18
+      "score": 19
     },
     {
       "date": "2026-03-09",
@@ -295,7 +294,7 @@
     },
     {
       "date": "2026-03-12",
-      "score": 15
+      "score": 14
     },
     {
       "date": "2026-03-13",
@@ -303,11 +302,11 @@
     },
     {
       "date": "2026-03-16",
-      "score": 28
+      "score": 27
     },
     {
       "date": "2026-03-17",
-      "score": 30
+      "score": 29
     },
     {
       "date": "2026-03-18",
@@ -315,11 +314,11 @@
     },
     {
       "date": "2026-03-19",
-      "score": 22
+      "score": 21
     },
     {
       "date": "2026-03-20",
-      "score": 18
+      "score": 17
     },
     {
       "date": "2026-03-23",
@@ -327,35 +326,35 @@
     },
     {
       "date": "2026-03-24",
-      "score": 20
+      "score": 19
     },
     {
       "date": "2026-03-25",
-      "score": 18
-    },
-    {
-      "date": "2026-03-26",
-      "score": 24
-    },
-    {
-      "date": "2026-03-27",
       "score": 17
     },
     {
+      "date": "2026-03-26",
+      "score": 22
+    },
+    {
+      "date": "2026-03-27",
+      "score": 16
+    },
+    {
       "date": "2026-03-30",
-      "score": 13
+      "score": 12
     },
     {
       "date": "2026-03-31",
-      "score": 25
+      "score": 24
     },
     {
       "date": "2026-04-01",
-      "score": 25
+      "score": 23
     },
     {
       "date": "2026-04-02",
-      "score": 23
+      "score": 22
     },
     {
       "date": "2026-04-06",
@@ -367,179 +366,179 @@
     },
     {
       "date": "2026-04-08",
-      "score": 35
+      "score": 37
     },
     {
       "date": "2026-04-09",
-      "score": 43
-    },
-    {
-      "date": "2026-04-10",
       "score": 44
     },
     {
+      "date": "2026-04-10",
+      "score": 48
+    },
+    {
       "date": "2026-04-13",
-      "score": 57
-    },
-    {
-      "date": "2026-04-14",
-      "score": 59
-    },
-    {
-      "date": "2026-04-15",
       "score": 60
     },
     {
-      "date": "2026-04-16",
+      "date": "2026-04-14",
       "score": 63
+    },
+    {
+      "date": "2026-04-15",
+      "score": 64
+    },
+    {
+      "date": "2026-04-16",
+      "score": 67
     },
     {
       "date": "2026-04-17",
-      "score": 73
+      "score": 76
     },
     {
       "date": "2026-04-20",
-      "score": 70
-    },
-    {
-      "date": "2026-04-21",
-      "score": 62
-    },
-    {
-      "date": "2026-04-22",
-      "score": 69
-    },
-    {
-      "date": "2026-04-23",
-      "score": 64
-    },
-    {
-      "date": "2026-04-24",
-      "score": 68
-    },
-    {
-      "date": "2026-04-27",
-      "score": 68
-    },
-    {
-      "date": "2026-04-28",
-      "score": 63
-    },
-    {
-      "date": "2026-04-29",
-      "score": 62
-    },
-    {
-      "date": "2026-04-30",
-      "score": 71
-    },
-    {
-      "date": "2026-05-01",
-      "score": 72
-    },
-    {
-      "date": "2026-05-04",
-      "score": 59
-    },
-    {
-      "date": "2026-05-05",
-      "score": 75
-    },
-    {
-      "date": "2026-05-06",
-      "score": 77
-    },
-    {
-      "date": "2026-05-07",
-      "score": 64
-    },
-    {
-      "date": "2026-05-08",
       "score": 74
     },
     {
-      "date": "2026-05-11",
-      "score": 67
+      "date": "2026-04-21",
+      "score": 66
     },
     {
-      "date": "2026-05-12",
-      "score": 65
+      "date": "2026-04-22",
+      "score": 73
     },
     {
-      "date": "2026-05-13",
-      "score": 72
-    },
-    {
-      "date": "2026-05-14",
-      "score": 71
-    },
-    {
-      "date": "2026-05-15",
-      "score": 58
-    },
-    {
-      "date": "2026-05-18",
+      "date": "2026-04-23",
       "score": 68
     },
     {
-      "date": "2026-05-19",
+      "date": "2026-04-24",
+      "score": 72
+    },
+    {
+      "date": "2026-04-27",
+      "score": 73
+    },
+    {
+      "date": "2026-04-28",
+      "score": 68
+    },
+    {
+      "date": "2026-04-29",
+      "score": 67
+    },
+    {
+      "date": "2026-04-30",
+      "score": 75
+    },
+    {
+      "date": "2026-05-01",
+      "score": 75
+    },
+    {
+      "date": "2026-05-04",
       "score": 64
     },
     {
-      "date": "2026-05-20",
-      "score": 69
+      "date": "2026-05-05",
+      "score": 78
     },
     {
-      "date": "2026-05-21",
-      "score": 70
-    },
-    {
-      "date": "2026-05-22",
+      "date": "2026-05-06",
       "score": 79
     },
     {
-      "date": "2026-05-25",
-      "score": 79
-    },
-    {
-      "date": "2026-05-26",
-      "score": 72
-    },
-    {
-      "date": "2026-05-27",
+      "date": "2026-05-07",
       "score": 68
     },
     {
-      "date": "2026-05-28",
-      "score": 71
+      "date": "2026-05-08",
+      "score": 77
     },
     {
-      "date": "2026-05-29",
+      "date": "2026-05-11",
       "score": 70
     },
     {
-      "date": "2026-06-01",
+      "date": "2026-05-12",
+      "score": 69
+    },
+    {
+      "date": "2026-05-13",
+      "score": 74
+    },
+    {
+      "date": "2026-05-14",
+      "score": 74
+    },
+    {
+      "date": "2026-05-15",
+      "score": 62
+    },
+    {
+      "date": "2026-05-18",
       "score": 71
     },
     {
-      "date": "2026-06-02",
+      "date": "2026-05-19",
       "score": 67
     },
     {
+      "date": "2026-05-20",
+      "score": 71
+    },
+    {
+      "date": "2026-05-21",
+      "score": 72
+    },
+    {
+      "date": "2026-05-22",
+      "score": 80
+    },
+    {
+      "date": "2026-05-25",
+      "score": 80
+    },
+    {
+      "date": "2026-05-26",
+      "score": 74
+    },
+    {
+      "date": "2026-05-27",
+      "score": 71
+    },
+    {
+      "date": "2026-05-28",
+      "score": 73
+    },
+    {
+      "date": "2026-05-29",
+      "score": 72
+    },
+    {
+      "date": "2026-06-01",
+      "score": 73
+    },
+    {
+      "date": "2026-06-02",
+      "score": 70
+    },
+    {
       "date": "2026-06-03",
-      "score": 57
+      "score": 61
     },
     {
       "date": "2026-06-04",
-      "score": 63
+      "score": 65
     },
     {
       "date": "2026-06-05",
-      "score": 38
+      "score": 40
     },
     {
       "date": "2026-06-08",
-      "score": 40
+      "score": 42
     },
     {
       "date": "2026-06-09",
@@ -547,15 +546,15 @@
     },
     {
       "date": "2026-06-10",
-      "score": 22
+      "score": 21
     },
     {
       "date": "2026-06-11",
-      "score": 32
+      "score": 30
     },
     {
       "date": "2026-06-12",
-      "score": 38
+      "score": 35
     },
     {
       "date": "2026-06-15",
@@ -563,7 +562,7 @@
     },
     {
       "date": "2026-06-16",
-      "score": 38
+      "score": 37
     },
     {
       "date": "2026-06-17",
@@ -571,47 +570,47 @@
     },
     {
       "date": "2026-06-18",
-      "score": 34
+      "score": 33
     },
     {
       "date": "2026-06-22",
-      "score": 38
+      "score": 37
     },
     {
       "date": "2026-06-23",
-      "score": 25
+      "score": 24
     },
     {
       "date": "2026-06-24",
-      "score": 22
+      "score": 19
     },
     {
       "date": "2026-06-25",
-      "score": 26
+      "score": 24
     },
     {
       "date": "2026-06-26",
-      "score": 29
+      "score": 25
     },
     {
       "date": "2026-06-29",
-      "score": 34
+      "score": 30
     },
     {
       "date": "2026-06-30",
-      "score": 31
+      "score": 29
     },
     {
       "date": "2026-07-01",
-      "score": 38
+      "score": 35
     },
     {
       "date": "2026-07-02",
-      "score": 49
+      "score": 45
     },
     {
       "date": "2026-07-06",
-      "score": 49
+      "score": 45
     },
     {
       "date": "2026-07-07",
@@ -619,31 +618,31 @@
     },
     {
       "date": "2026-07-08",
-      "score": 38
+      "score": 39
     },
     {
       "date": "2026-07-09",
-      "score": 49
+      "score": 52
     },
     {
       "date": "2026-07-10",
-      "score": 54
+      "score": 58
     },
     {
       "date": "2026-07-13",
-      "score": 52
+      "score": 55
     },
     {
       "date": "2026-07-14",
-      "score": 47
+      "score": 50
     },
     {
       "date": "2026-07-15",
-      "score": 52
+      "score": 51
     },
     {
       "date": "2026-07-16",
-      "score": 57
+      "score": 56
     },
     {
       "date": "2026-07-17",
@@ -655,31 +654,31 @@
     },
     {
       "date": "2026-07-21",
-      "score": 38
+      "score": 39
     },
     {
       "date": "2026-07-22",
-      "score": 43
-    },
-    {
-      "date": "2026-07-23",
-      "score": 37
-    },
-    {
-      "date": "2026-07-24",
       "score": 47
     },
     {
-      "date": "2026-07-27",
-      "score": 48
+      "date": "2026-07-23",
+      "score": 42
     },
     {
-      "date": "2026-07-28",
+      "date": "2026-07-24",
+      "score": 51
+    },
+    {
+      "date": "2026-07-27",
       "score": 52
     },
     {
+      "date": "2026-07-28",
+      "score": 53
+    },
+    {
       "date": "2026-07-29",
-      "score": 31
+      "score": 30
     },
     {
       "date": "2026-07-30",
@@ -687,31 +686,31 @@
     },
     {
       "date": "2026-07-31",
-      "score": 45
+      "score": 48
     },
     {
       "date": "2026-08-03",
-      "score": 54
+      "score": 56
     },
     {
       "date": "2026-08-04",
-      "score": 58
+      "score": 61
     },
     {
       "date": "2026-08-05",
-      "score": 67
+      "score": 69
     },
     {
       "date": "2026-08-06",
-      "score": 65
+      "score": 67
     },
     {
       "date": "2026-08-07",
-      "score": 66
+      "score": 67
     },
     {
       "date": "2026-08-10",
-      "score": 74
+      "score": 75
     },
     {
       "date": "2026-08-11",
@@ -727,11 +726,11 @@
     },
     {
       "date": "2026-08-14",
-      "score": 78
+      "score": 79
     },
     {
       "date": "2026-08-17",
-      "score": 70
+      "score": 72
     },
     {
       "date": "2026-08-18",
@@ -739,35 +738,35 @@
     },
     {
       "date": "2026-08-19",
-      "score": 73
+      "score": 72
     },
     {
       "date": "2026-08-20",
-      "score": 60
-    },
-    {
-      "date": "2026-08-21",
-      "score": 72
-    },
-    {
-      "date": "2026-08-24",
-      "score": 72
-    },
-    {
-      "date": "2026-08-25",
-      "score": 68
-    },
-    {
-      "date": "2026-08-26",
       "score": 62
     },
     {
+      "date": "2026-08-21",
+      "score": 74
+    },
+    {
+      "date": "2026-08-24",
+      "score": 73
+    },
+    {
+      "date": "2026-08-25",
+      "score": 69
+    },
+    {
+      "date": "2026-08-26",
+      "score": 65
+    },
+    {
       "date": "2026-08-27",
-      "score": 60
+      "score": 63
     },
     {
       "date": "2026-08-28",
-      "score": 59
+      "score": 61
     },
     {
       "date": "2026-08-31",
@@ -775,31 +774,31 @@
     },
     {
       "date": "2026-09-01",
-      "score": 46
+      "score": 44
     },
     {
       "date": "2026-09-02",
-      "score": 53
+      "score": 51
     },
     {
       "date": "2026-09-03",
-      "score": 59
+      "score": 58
     },
     {
       "date": "2026-09-04",
-      "score": 48
-    },
-    {
-      "date": "2026-09-07",
       "score": 46
     },
     {
+      "date": "2026-09-07",
+      "score": 44
+    },
+    {
       "date": "2026-09-08",
-      "score": 37
+      "score": 35
     },
     {
       "date": "2026-09-09",
-      "score": 35
+      "score": 34
     },
     {
       "date": "2026-09-10",
@@ -815,7 +814,7 @@
     },
     {
       "date": "2026-09-15",
-      "score": 34
+      "score": 33
     },
     {
       "date": "2026-09-16",
@@ -823,87 +822,87 @@
     },
     {
       "date": "2026-09-17",
-      "score": 39
-    },
-    {
-      "date": "2026-09-18",
       "score": 41
     },
     {
-      "date": "2026-09-21",
+      "date": "2026-09-18",
       "score": 44
     },
     {
-      "date": "2026-09-22",
-      "score": 54
-    },
-    {
-      "date": "2026-09-23",
-      "score": 50
-    },
-    {
-      "date": "2026-09-24",
-      "score": 47
-    },
-    {
-      "date": "2026-09-25",
+      "date": "2026-09-21",
       "score": 48
     },
     {
+      "date": "2026-09-22",
+      "score": 57
+    },
+    {
+      "date": "2026-09-23",
+      "score": 55
+    },
+    {
+      "date": "2026-09-24",
+      "score": 52
+    },
+    {
+      "date": "2026-09-25",
+      "score": 53
+    },
+    {
       "date": "2026-09-28",
-      "score": 39
-    },
-    {
-      "date": "2026-09-29",
-      "score": 31
-    },
-    {
-      "date": "2026-09-30",
-      "score": 28
-    },
-    {
-      "date": "2026-10-01",
-      "score": 24
-    },
-    {
-      "date": "2026-10-02",
-      "score": 30
-    },
-    {
-      "date": "2026-10-05",
-      "score": 34
-    },
-    {
-      "date": "2026-10-06",
-      "score": 45
-    },
-    {
-      "date": "2026-10-07",
-      "score": 39
-    },
-    {
-      "date": "2026-10-08",
-      "score": 36
-    },
-    {
-      "date": "2026-10-09",
-      "score": 38
-    },
-    {
-      "date": "2026-10-12",
       "score": 44
     },
     {
+      "date": "2026-09-29",
+      "score": 37
+    },
+    {
+      "date": "2026-09-30",
+      "score": 35
+    },
+    {
+      "date": "2026-10-01",
+      "score": 31
+    },
+    {
+      "date": "2026-10-02",
+      "score": 36
+    },
+    {
+      "date": "2026-10-05",
+      "score": 41
+    },
+    {
+      "date": "2026-10-06",
+      "score": 51
+    },
+    {
+      "date": "2026-10-07",
+      "score": 46
+    },
+    {
+      "date": "2026-10-08",
+      "score": 43
+    },
+    {
+      "date": "2026-10-09",
+      "score": 44
+    },
+    {
+      "date": "2026-10-12",
+      "score": 49
+    },
+    {
       "date": "2026-10-13",
-      "score": 45
+      "score": 50
     },
     {
       "date": "2026-10-14",
-      "score": 39
+      "score": 44
     },
     {
       "date": "2026-10-15",
-      "score": 37
+      "score": 41
     },
     {
       "date": "2026-10-16",
@@ -911,7 +910,7 @@
     },
     {
       "date": "2026-10-19",
-      "score": 21
+      "score": 22
     },
     {
       "date": "2026-10-20",
@@ -919,19 +918,19 @@
     },
     {
       "date": "2026-10-21",
-      "score": 27
+      "score": 28
     },
     {
       "date": "2026-10-22",
-      "score": 29
+      "score": 26
     },
     {
       "date": "2026-10-23",
-      "score": 16
+      "score": 14
     },
     {
       "date": "2026-10-26",
-      "score": 18
+      "score": 17
     },
     {
       "date": "2026-10-27",
@@ -943,23 +942,23 @@
     },
     {
       "date": "2026-10-29",
-      "score": 36
+      "score": 34
     },
     {
       "date": "2026-10-30",
-      "score": 27
+      "score": 23
     },
     {
       "date": "2026-11-02",
-      "score": 22
+      "score": 19
     },
     {
       "date": "2026-11-03",
-      "score": 12
+      "score": 10
     },
     {
       "date": "2026-11-04",
-      "score": 33
+      "score": 28
     },
     {
       "date": "2026-11-05",
@@ -967,43 +966,43 @@
     },
     {
       "date": "2026-11-06",
-      "score": 5
+      "score": 4
     },
     {
       "date": "2026-11-09",
-      "score": 17
+      "score": 15
     },
     {
       "date": "2026-11-10",
-      "score": 19
+      "score": 16
     },
     {
       "date": "2026-11-11",
-      "score": 26
+      "score": 23
     },
     {
       "date": "2026-11-12",
-      "score": 21
+      "score": 20
     },
     {
       "date": "2026-11-13",
-      "score": 33
+      "score": 32
     },
     {
       "date": "2026-11-16",
-      "score": 21
+      "score": 18
     },
     {
       "date": "2026-11-17",
-      "score": 7
-    },
-    {
-      "date": "2026-11-18",
       "score": 6
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-11-18",
       "score": 5
+    },
+    {
+      "date": "2026-11-19",
+      "score": 4
     },
     {
       "date": "2026-11-20",
@@ -1011,23 +1010,23 @@
     },
     {
       "date": "2026-11-23",
-      "score": 6
+      "score": 5
     },
     {
       "date": "2026-11-24",
-      "score": 12
-    },
-    {
-      "date": "2026-11-25",
-      "score": 10
-    },
-    {
-      "date": "2026-11-26",
       "score": 11
     },
     {
+      "date": "2026-11-25",
+      "score": 9
+    },
+    {
+      "date": "2026-11-26",
+      "score": 9
+    },
+    {
       "date": "2026-11-27",
-      "score": 14
+      "score": 13
     },
     {
       "date": "2026-11-30",
@@ -1035,43 +1034,43 @@
     },
     {
       "date": "2026-12-01",
-      "score": 26
+      "score": 27
     },
     {
       "date": "2026-12-02",
-      "score": 30
+      "score": 29
     },
     {
       "date": "2026-12-03",
-      "score": 25
+      "score": 24
     },
     {
       "date": "2026-12-04",
-      "score": 26
+      "score": 28
     },
     {
       "date": "2026-12-07",
-      "score": 20
-    },
-    {
-      "date": "2026-12-08",
       "score": 21
     },
     {
+      "date": "2026-12-08",
+      "score": 20
+    },
+    {
       "date": "2026-12-09",
-      "score": 17
+      "score": 16
     },
     {
       "date": "2026-12-10",
-      "score": 5
+      "score": 4
     },
     {
       "date": "2026-12-11",
-      "score": 8
+      "score": 7
     },
     {
       "date": "2026-12-14",
-      "score": 6
+      "score": 5
     },
     {
       "date": "2026-12-15",
@@ -1087,11 +1086,15 @@
     },
     {
       "date": "2026-12-18",
-      "score": 39
+      "score": 41
     },
     {
       "date": "2026-12-21",
-      "score": 58
+      "score": 63
+    },
+    {
+      "date": "2026-12-22",
+      "score": 61
     }
   ]
 }
