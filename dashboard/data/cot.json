@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T00:01:44Z",
-  "report_date": "2026-12-19",
+  "generated_at": "2026-12-26T00:47:14Z",
+  "report_date": "2026-12-26",
   "signal_count": 0,
   "buy_signals": [],
   "full_status": [
@@ -25,7 +25,7 @@
     {
       "commodity": "E-mini S&P 500",
       "commercial_signal": false,
-      "trend_signal": false,
+      "trend_signal": true,
       "combined": false
     },
     {
