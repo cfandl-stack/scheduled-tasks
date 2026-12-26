@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T06:27:38Z",
-  "as_of": "2026-12-24",
+  "generated_at": "2026-12-26T06:14:25Z",
+  "as_of": "2026-12-25",
   "index": 44,
-  "today": 50,
+  "today": 43,
   "rating": "Fear",
   "rating_de": "Angst",
-  "previous_day": 42,
+  "previous_day": 44,
   "one_week_ago": 37,
   "one_month_ago": 21,
   "components_scored": 9,
@@ -17,58 +17,58 @@
         {
           "key": "funding",
           "name_de": "Funding",
-          "score": 73,
-          "value": 0.00652,
-          "value_label": "+0,0065 %",
-          "value_date": "2026-12-24",
+          "score": 12,
+          "value": 0.000818,
+          "value_label": "+0,0008 %",
+          "value_date": "2026-12-25",
           "description_de": "Wer zahlt, um long zu sein: Tagesmittel der Perpetual-Funding-Rate (je 8 Stunden). Hohes Funding = gehebelte Longs = Gier.",
           "source": "OKX",
-          "history_days": 165,
+          "history_days": 166,
           "error": null
         },
         {
           "key": "oi_change",
           "name_de": "Open-Interest-Änderung",
-          "score": 40,
-          "value": -0.522236,
-          "value_label": "−0,5 %",
-          "value_date": "2026-12-24",
+          "score": 25,
+          "value": -1.597955,
+          "value_label": "−1,6 %",
+          "value_date": "2026-12-25",
           "description_de": "24-Stunden-Änderung des offenen BTC-Futures-Interesses: frischer Hebel fließt rein (Gier) oder wird abgebaut (Angst).",
           "source": "OKX",
-          "history_days": 245,
+          "history_days": 246,
           "error": null
         },
         {
           "key": "long_short",
           "name_de": "Long/Short",
-          "score": 47,
-          "value": 1.51,
-          "value_label": "1,51",
-          "value_date": "2026-12-24",
+          "score": 46,
+          "value": 1.5,
+          "value_label": "1,50",
+          "value_date": "2026-12-25",
           "description_de": "Verhältnis der Konten mit Long- zu Short-Positionen. Mehr Longs = Gier.",
           "source": "OKX",
-          "history_days": 246,
+          "history_days": 247,
           "error": null
         },
         {
           "key": "liquidations",
           "name_de": "Liquidationen",
           "score": null,
-          "value": 0.736896,
-          "value_label": "11 / 30 Mio. $",
-          "value_date": "2026-12-24",
+          "value": 0.681234,
+          "value_label": "6 / 14 Mio. $",
+          "value_date": "2026-12-25",
           "description_de": "Zwangsverkäufe eines UTC-Tages, Longs / Shorts in Mio. $. Werden vor allem Longs liquidiert = Angst, vor allem Shorts = Gier.",
           "source": "OKX",
-          "history_days": 31,
-          "error": "Sammle Historie (31/60 Tage)"
+          "history_days": 32,
+          "error": "Sammle Historie (32/60 Tage)"
         },
         {
           "key": "rsi_vol",
           "name_de": "RSI und Volatilität",
-          "score": 17,
-          "value": 41.302901,
-          "value_label": "RSI 41",
-          "value_date": "2026-12-23",
+          "score": 26,
+          "value": 47.407571,
+          "value_label": "RSI 47",
+          "value_date": "2026-12-24",
           "description_de": "Wie überdehnt der Kurs ist: Mittel aus RSI(14) und invertierter 30-Tage-Volatilität. Hoher RSI bei ruhigem Markt = Gier.",
           "source": "Yahoo Finance",
           "history_days": 364,
@@ -95,10 +95,10 @@
         {
           "key": "stablecoins",
           "name_de": "Stablecoin-Zufluss",
-          "score": 26,
-          "value": -0.583561,
-          "value_label": "−0,6 %",
-          "value_date": "2026-12-24",
+          "score": 30,
+          "value": -0.470371,
+          "value_label": "−0,5 %",
+          "value_date": "2026-12-25",
           "description_de": "7-Tage-Änderung der gesamten Stablecoin-Marktkapitalisierung: trockenes Pulver, das in den Markt kommt.",
           "source": "DefiLlama",
           "history_days": 365,
@@ -107,10 +107,10 @@
         {
           "key": "coinbase_premium",
           "name_de": "Coinbase-Premium",
-          "score": 54,
-          "value": -0.06419,
-          "value_label": "−0,064 %",
-          "value_date": "2026-12-24",
+          "score": 52,
+          "value": -0.067806,
+          "value_label": "−0,068 %",
+          "value_date": "2026-12-25",
           "description_de": "Aufschlag von BTC-USD auf Coinbase gegenüber BTC-USDT im Ausland: US-Käufer zahlen mehr = Gier.",
           "source": "Coinbase vs. Binance",
           "history_days": 365,
@@ -144,11 +144,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2025-12-25",
-      "daily": 51,
-      "index": 52
-    },
     {
       "date": "2025-12-26",
       "daily": 49,
@@ -1967,6 +1962,11 @@
     {
       "date": "2026-12-24",
       "daily": 50,
+      "index": 44
+    },
+    {
+      "date": "2026-12-25",
+      "daily": 43,
       "index": 44
     }
   ]
