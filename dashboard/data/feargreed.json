@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T04:13:34Z",
-  "as_of": "2026-12-28",
-  "score": 65,
+  "generated_at": "2026-12-30T02:41:45Z",
+  "as_of": "2026-12-29",
+  "score": 68,
   "rating": "Greed",
   "rating_de": "Gier",
-  "previous_close": 77,
-  "one_week_ago": 63,
+  "previous_close": 65,
+  "one_week_ago": 52,
   "one_month_ago": 13,
-  "one_year_ago": 78,
+  "one_year_ago": 68,
   "components": [
     {
       "key": "momentum",
@@ -16,40 +16,40 @@
       "score": 18,
       "rating": "Extreme Fear",
       "rating_de": "Extreme Angst",
-      "value": -1.6553,
-      "value_label": "S&P 500 vs. 125T-Schnitt: -1.7%",
+      "value": -1.985,
+      "value_label": "S&P 500 vs. 125T-Schnitt: -2.0%",
       "description_de": "S&P 500 im Vergleich zu seinem gleitenden 125-Tage-Durchschnitt. Deutlich darüber = Gier."
     },
     {
       "key": "strength",
       "name": "Stock Price Strength",
       "name_de": "Kursstärke",
-      "score": 28,
-      "rating": "Fear",
-      "rating_de": "Angst",
-      "value": 0.9524,
-      "value_label": "Netto 52W-Hochs: +1.0% des Korbs",
+      "score": 54,
+      "rating": "Neutral",
+      "rating_de": "Neutral",
+      "value": 3.8095,
+      "value_label": "Netto 52W-Hochs: +3.8% des Korbs",
       "description_de": "Anteil der ~100 größten US-Aktien auf 52-Wochen-Hoch minus Anteil auf 52-Wochen-Tief (Näherung für NYSE-Hochs/-Tiefs)."
     },
     {
       "key": "breadth",
       "name": "Stock Price Breadth",
       "name_de": "Marktbreite",
-      "score": 81,
-      "rating": "Extreme Greed",
-      "rating_de": "Extreme Gier",
-      "value": 7.8719,
-      "value_label": "Netto-Aufwärtsvolumen (20T): +7.9%",
+      "score": 73,
+      "rating": "Greed",
+      "rating_de": "Gier",
+      "value": 5.5581,
+      "value_label": "Netto-Aufwärtsvolumen (20T): +5.6%",
       "description_de": "Volumen steigender minus fallender Aktien des Korbs über 20 Tage (Näherung für den McClellan Volume Summation Index)."
     },
     {
       "key": "put_call",
       "name": "Put and Call Options",
       "name_de": "Put/Call-Optionen",
-      "score": 86,
+      "score": 88,
       "rating": "Extreme Greed",
       "rating_de": "Extreme Gier",
-      "value": 0.8345,
+      "value": 0.8321,
       "value_label": "VIX/VIX3M (5T-Ø): 0.83",
       "description_de": "5-Tage-Schnitt von VIX/VIX3M als Ersatz für die Put/Call-Ratio. Hoher Wert = teure kurzfristige Absicherung = Angst."
     },
@@ -57,41 +57,37 @@
       "key": "volatility",
       "name": "Market Volatility",
       "name_de": "Marktvolatilität",
-      "score": 100,
+      "score": 99,
       "rating": "Extreme Greed",
       "rating_de": "Extreme Gier",
-      "value": -27.4654,
-      "value_label": "VIX vs. 50T-Schnitt: -27.5%",
+      "value": -26.7021,
+      "value_label": "VIX vs. 50T-Schnitt: -26.7%",
       "description_de": "VIX im Vergleich zu seinem gleitenden 50-Tage-Durchschnitt. Steigende Volatilität = Angst."
     },
     {
       "key": "safe_haven",
       "name": "Safe Haven Demand",
       "name_de": "Nachfrage nach sicheren Häfen",
-      "score": 64,
+      "score": 59,
       "rating": "Greed",
       "rating_de": "Gier",
-      "value": 2.0681,
-      "value_label": "SPY − IEF (20T): +2.1 Pp",
+      "value": 1.3115,
+      "value_label": "SPY − IEF (20T): +1.3 Pp",
       "description_de": "20-Tage-Rendite von Aktien (SPY) minus Staatsanleihen (IEF). Anleihen vorne = Flucht in Sicherheit = Angst."
     },
     {
       "key": "junk_bond",
       "name": "Junk Bond Demand",
       "name_de": "Nachfrage nach Hochzinsanleihen",
-      "score": 79,
+      "score": 84,
       "rating": "Extreme Greed",
       "rating_de": "Extreme Gier",
-      "value": 0.9828,
-      "value_label": "HYG − IEF (20T): +1.0 Pp",
+      "value": 1.1546,
+      "value_label": "HYG − IEF (20T): +1.2 Pp",
       "description_de": "20-Tage-Rendite von Hochzinsanleihen (HYG) minus Staatsanleihen (IEF) als Näherung für den Renditeaufschlag. Junk Bonds vorne = Gier."
     }
   ],
   "history": [
-    {
-      "date": "2025-12-31",
-      "score": 58
-    },
     {
       "date": "2026-01-02",
       "score": 66
@@ -1095,6 +1091,10 @@
     {
       "date": "2026-12-28",
       "score": 65
+    },
+    {
+      "date": "2026-12-29",
+      "score": 68
     }
   ]
 }
