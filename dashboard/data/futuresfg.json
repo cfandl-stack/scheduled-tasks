@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T07:15:34Z",
-  "as_of": "2026-12-31",
-  "index": 46,
-  "today": 42,
+  "generated_at": "2027-01-02T06:47:01Z",
+  "as_of": "2027-01-01",
+  "index": 45,
+  "today": 35,
   "rating": "Neutral",
   "rating_de": "Neutral",
   "previous_day": 47,
   "one_week_ago": 44,
-  "one_month_ago": 33,
+  "one_month_ago": 35,
   "components_scored": 9,
   "groups": [
     {
@@ -17,37 +17,37 @@
         {
           "key": "funding",
           "name_de": "Funding",
-          "score": 60,
-          "value": 0.005352,
-          "value_label": "+0,0054 %",
-          "value_date": "2026-12-31",
+          "score": 36,
+          "value": 0.003293,
+          "value_label": "+0,0033 %",
+          "value_date": "2027-01-01",
           "description_de": "Wer zahlt, um long zu sein: Tagesmittel der Perpetual-Funding-Rate (je 8 Stunden). Hohes Funding = gehebelte Longs = Gier.",
           "source": "OKX",
-          "history_days": 172,
+          "history_days": 173,
           "error": null
         },
         {
           "key": "oi_change",
           "name_de": "Open-Interest-Änderung",
-          "score": 25,
-          "value": -1.571338,
-          "value_label": "−1,6 %",
-          "value_date": "2026-12-31",
+          "score": 2,
+          "value": -6.796881,
+          "value_label": "−6,8 %",
+          "value_date": "2027-01-01",
           "description_de": "24-Stunden-Änderung des offenen BTC-Futures-Interesses: frischer Hebel fließt rein (Gier) oder wird abgebaut (Angst).",
           "source": "OKX",
-          "history_days": 252,
+          "history_days": 253,
           "error": null
         },
         {
           "key": "long_short",
           "name_de": "Long/Short",
-          "score": 75,
-          "value": 2.09,
-          "value_label": "2,09",
-          "value_date": "2026-12-31",
+          "score": 83,
+          "value": 2.29,
+          "value_label": "2,29",
+          "value_date": "2027-01-01",
           "description_de": "Verhältnis der Konten mit Long- zu Short-Positionen. Mehr Longs = Gier.",
           "source": "OKX",
-          "history_days": 253,
+          "history_days": 254,
           "error": null
         },
         {
@@ -71,7 +71,7 @@
           "value_date": "2026-12-31",
           "description_de": "Wie überdehnt der Kurs ist: Mittel aus RSI(14) und invertierter 30-Tage-Volatilität. Hoher RSI bei ruhigem Markt = Gier.",
           "source": "Yahoo Finance",
-          "history_days": 365,
+          "history_days": 364,
           "error": null
         }
       ]
@@ -83,9 +83,9 @@
         {
           "key": "etf_flows",
           "name_de": "ETF-Flows",
-          "score": 52,
-          "value": 0.0,
-          "value_label": "0,0 Mio. $",
+          "score": 50,
+          "value": -32400000.0,
+          "value_label": "−32 Mio. $",
           "value_date": "2026-12-31",
           "description_de": "Netto-Zu- und -Abflüsse der US-Spot-Bitcoin-ETFs am Tag.",
           "source": "Farside",
@@ -95,10 +95,10 @@
         {
           "key": "stablecoins",
           "name_de": "Stablecoin-Zufluss",
-          "score": 66,
-          "value": 0.150343,
-          "value_label": "+0,2 %",
-          "value_date": "2026-12-31",
+          "score": 40,
+          "value": -0.225956,
+          "value_label": "−0,2 %",
+          "value_date": "2027-01-01",
           "description_de": "7-Tage-Änderung der gesamten Stablecoin-Marktkapitalisierung: trockenes Pulver, das in den Markt kommt.",
           "source": "DefiLlama",
           "history_days": 365,
@@ -107,10 +107,10 @@
         {
           "key": "coinbase_premium",
           "name_de": "Coinbase-Premium",
-          "score": 15,
-          "value": -0.136059,
-          "value_label": "−0,136 %",
-          "value_date": "2026-12-31",
+          "score": 19,
+          "value": -0.128744,
+          "value_label": "−0,129 %",
+          "value_date": "2027-01-01",
           "description_de": "Aufschlag von BTC-USD auf Coinbase gegenüber BTC-USDT im Ausland: US-Käufer zahlen mehr = Gier.",
           "source": "Coinbase vs. Binance",
           "history_days": 365,
@@ -144,11 +144,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-01-01",
-      "daily": 47,
-      "index": 49
-    },
     {
       "date": "2026-01-02",
       "daily": 60,
@@ -1966,8 +1961,13 @@
     },
     {
       "date": "2026-12-31",
-      "daily": 42,
-      "index": 46
+      "daily": 44,
+      "index": 47
+    },
+    {
+      "date": "2027-01-01",
+      "daily": 35,
+      "index": 45
     }
   ]
 }
